@@ -1,0 +1,22 @@
+tml, body, #root {
+  width: 900px;
+  height: 900px;
+  margin: 0;
+}
+
+.dashboard {
+  width: 100vw;
+  height: 100vh;
+}
+
+
+.panel {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #111;
+  color: white;
+  padding: 16px;
+  border-radius: 8px;
+  width: 250px;
+}

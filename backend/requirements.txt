@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pandas
+sgp4
+numpy
+websockets
+python-multipart
